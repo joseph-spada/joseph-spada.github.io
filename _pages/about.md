@@ -43,7 +43,7 @@ In 2019, New Jersey enacted legislation to phase in a $15 minimum wage, rapidly 
 <div class="paper-entry" markdown="1">
 
 [**Firm Investment and the User Cost of Capital: New U.S. Corporate Tax Reform Evidence**](https://www.journals.uchicago.edu/doi/abs/10.1086/740382) (Jonathan Hartley, Kevin Hassett, and Joshua Rauh)  
-*Tax Policy and the Economy* Volume 40, 2026.
+***Tax Policy and the Economy*** Volume 40, 2026.
 <details style="margin-bottom: 1em;">
 <summary>Abstract</summary>
 The Tax Cuts and Jobs Act of 2017 (TCJA) marked the first time in three decades that material changes were made to the corporate tax code of the United States. Following the method of Auerbach and Hassett (1991), we use TCJA as a natural experiment to estimate the impact of changes in user cost of capital on investment. Using cross-sectional data, we find that the user cost is associated with higher rates of investment consistent with previous studies. BEA asset types with greater reductions in user cost of capital and marginal effective tax rate (METR) after the 2017 TCJA had greater increases in their investment rates several years after the tax reform, with individually statistically significant coefficients in half of the post-TCJA years. On average across years we find the magnitude of a 1 percentage point decrease in user cost is associated with a statistically significant 1.86 percentage point increase in the rate of investment. This translates into an investment elasticity of-2.11, about three times the investment response assumed in Congressional Budget Office models.
@@ -53,7 +53,7 @@ The Tax Cuts and Jobs Act of 2017 (TCJA) marked the first time in three decades 
 
 <div class="paper-entry" markdown="1">
 
-**Business Incentives and Economic Activity: Evidence from Alabama** (Rebecca Lester, Natalie Millar, and Joshua Rauh)  
+[**Business Incentives and Economic Activity: Evidence from Alabama**](https://drive.google.com/file/d/1yWgT8qZg4GGHaquaqvOkP87S-NbAhdE0/view) (Rebecca Lester, Natalie Millar, and Joshua Rauh)  
 *In progress*.
 
 <!--

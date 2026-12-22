@@ -8,7 +8,7 @@ redirect_from:
 
 I'm a first-year Ph.D. student in economics at the University of Michigan. I'm interested in research at the intersection of labor, public, and urban/spatial economics.
 
-Prior to beginning my Ph.D., I worked as a research analyst at Stanford University on the [State and Local Governance Initiative](https://www.hoover.org/research-teams/state-and-local-governance-initiative) at the Hoover Institution and the [Stanford Initiative for Business, Taxation, and Society (STAX)](https://stax.stanford.edu) at the Graduate School of Business. I also worked as an associate at [Keystone Strategy](https://www.keystone.com) in New York, an economics and strategy consulting firm.
+Prior to beginning my Ph.D., I worked as a research analyst at Stanford University on the [State and Local Governance Initiative](https://www.hoover.org/research-teams/state-and-local-governance-initiative) at the Hoover Institution and the [Stanford Initiative for Business, Taxation, and Society (STAX)](https://stax.stanford.edu) at the Graduate School of Business.
 
 I received a BA in economics and computer science from Middlebury College in 2022, and an MA in the social sciences (concentration in economics) from the University of Chicago in 2024.
 
@@ -38,20 +38,12 @@ In 2019, New Jersey enacted legislation to phase in a $15 minimum wage, rapidly 
 
 </div>
 
-## Works in Progress
-
-<div class="paper-entry" markdown="1">
-
-**Firm-Level Productivity and the Fiscal Returns to Customized Job Training** (with Natalie Millar)  
-
-</div>
-
 ## Research Supported
 
 <div class="paper-entry" markdown="1">
 
-[**Firm Investment and the User Cost of Capital: New US Corporate Tax Reform Evidence**](https://www.journals.uchicago.edu/doi/abs/10.1086/740382) (Jonathan Hartley, Kevin Hassett, and Joshua Rauh)  
-*Tax Policy and the Economy*, vol. 40, 2026.
+[**Firm Investment and the User Cost of Capital: New U.S. Corporate Tax Reform Evidence**](https://www.journals.uchicago.edu/doi/abs/10.1086/740382) (Jonathan Hartley, Kevin Hassett, and Joshua Rauh)  
+*Tax Policy and the Economy* Volume 40, 2026.
 <details style="margin-bottom: 1em;">
 <summary>Abstract</summary>
 The Tax Cuts and Jobs Act of 2017 (TCJA) marked the first time in three decades that material changes were made to the corporate tax code of the United States. Following the method of Auerbach and Hassett (1991), we use TCJA as a natural experiment to estimate the impact of changes in user cost of capital on investment. Using cross-sectional data, we find that the user cost is associated with higher rates of investment consistent with previous studies. BEA asset types with greater reductions in user cost of capital and marginal effective tax rate (METR) after the 2017 TCJA had greater increases in their investment rates several years after the tax reform, with individually statistically significant coefficients in half of the post-TCJA years. On average across years we find the magnitude of a 1 percentage point decrease in user cost is associated with a statistically significant 1.86 percentage point increase in the rate of investment. This translates into an investment elasticity of-2.11, about three times the investment response assumed in Congressional Budget Office models.
